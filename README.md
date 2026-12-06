@@ -123,7 +123,9 @@ Reports are saved in `reports/`.
 
 ## 📄 Sample Output
 
-_Add a screenshot of the terminal run and a snippet of a generated report here._
+<img width="959" height="476" alt="Screenshot 2026-12-06 181433" src="https://github.com/user-attachments/assets/a615d6da-753d-40f0-87c9-373204a67422" />
+<img width="959" height="393" alt="Screenshot 2026-12-06 181456" src="https://github.com/user-attachments/assets/0e701609-17c5-4096-8498-e010f5cfbbc6" />
+
 
 ## 🔮 Future Improvements
 
